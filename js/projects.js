@@ -47,6 +47,19 @@ const PROJECTS = [
     closeUp: "88% 34%",
   },
   {
+    id: "start-first",
+    title: "Start First",
+    categories: ["Video Editing", "Motion Graphics"],
+    description: "A short motivational video in Somali about starting before you feel ready.",
+    about: "The message is simple: do not wait for confidence. Start first, and confidence follows. Large moving words sit behind the speaker, captions follow her voice, and purple and yellow keep every scene in one style.",
+    role: "Video editing and motion graphics",
+    video: "videos/start-first.mp4",
+    images: [
+      { file: "images/work/start-first.jpg", width: 1080, height: 1920, alt: "Still from the video: a speaker in a purple hijab on a yellow background, with large Somali text behind her" },
+    ],
+    colors: ["#ffc020", "#4a1637", "#f7f2e8"],
+  },
+  {
     id: "hilaac-internet-services",
     title: "Hilaac Internet Services",
     categories: ["Motion Graphics", "Video Editing", "Advertising & Campaign Design"],
